@@ -14,5 +14,5 @@ This repository contains a streamlined, task-oriented Standard Operating Procedu
 * **Admonitions:** Dedicated **Note** and **Warning** callouts to prevent common mapping errors (such as editing outside assigned task boundaries).
 
 ## Repository Structure
-* [`josm-building-digitization-sop.md`](./josm-building-digitization-sop.md) — Complete procedural guide and keyboard shortcut cheat sheet.
-* [`./assets/`](./assets/) — Annotated screenshots supporting key setup and validation steps.
+* Complete procedural guide and keyboard shortcut cheat sheet.
+* Annotated screenshots supporting key setup and validation steps.
