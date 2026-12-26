@@ -13,4 +13,4 @@ Before installing JOSM, you need to create an account on OpenStreetMap.
    * Apple macOS: `JOSM macOS .zip package`
 
 <img src="./assets/josm-download-table.png" alt="JOSM download table" width="600"><br>
-<sub><i>The version number shown in the screenshot (for example, tested 19700) may vary as newer updates are released.<i><sub>
+<sub><i>The version number shown in the screenshot (for example, tested 19700) may vary as newer updates are released.</i></sub>
