@@ -1,4 +1,4 @@
-# JOSM Building Digitization SOP for Humanitarian Mapathons
+# JOSM Guide for Humanitarian Mapathons
 
 > **Status:** Work in Progress — New sections and visual walkthroughs are actively being added.
 
@@ -6,7 +6,7 @@
 
 During humanitarian mapathons (such as those organized via the HOT Tasking Manager), volunteer mappers often start with the web-based iD Editor before transitioning to **JOSM** (Java OpenStreetMap Editor) for higher speed and geometric accuracy. While the official JOSM documentation is comprehensive, new volunteers frequently struggle with initial configuration and essential keyboard shortcuts.
 
-This repository contains a streamlined, task-oriented Standard Operating Procedure (SOP) designed to get beginners operational within minutes.
+This repository contains a streamlined, step-by-step beginner's guide designed to get new mappers operational within minutes.
 
 ## Editorial & Style Choices
 
@@ -21,12 +21,12 @@ This repository contains a streamlined, task-oriented Standard Operating Procedu
 
 This project follows a **Docs-as-Code** and **Single Sourcing** methodology to ensure consistency and eliminate duplicate maintenance:
 
-* **Single Source of Truth:** All content is authored and maintained exclusively in Markdown (`josm-building-digitization-sop.md`) using **Visual Studio Code**.
-* **Automated Multi-Format Output:** The printable deliverable (`josm-building-digitization-sop.pdf`) is generated directly from the Markdown source via the *Markdown PDF* extension, keeping web and PDF versions synchronized.
+* **Single Source of Truth:** All content is authored and maintained exclusively in Markdown (`josm-guide.md`) using **Visual Studio Code**.
+* **Automated Multi-Format Output:** The printable deliverable (`josm-guide.pdf`) is generated directly from the Markdown source via the *Markdown PDF* extension, keeping web and PDF versions synchronized.
 * **Version Control:** Updates are tracked via Git with descriptive commit history.
 
 ## Repository Structure
 
-* `josm-building-digitization-sop.md`: Master Markdown source file containing the procedural guide and keyboard shortcut cheat sheet.
-* `josm-building-digitization-sop.pdf`: Auto-generated PDF deliverable synchronized with the Markdown source.
+* `josm-guide.md`: Master Markdown source file containing the procedural guide and keyboard shortcut cheat sheet.
+* `josm-guide.pdf`: Auto-generated PDF deliverable synchronized with the Markdown source.
 * `assets/`: Annotated screenshots supporting key setup and validation steps.
