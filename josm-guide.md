@@ -40,6 +40,7 @@ Before installing JOSM, you need to create an account on OpenStreetMap.
 2. Type `mis` in (H)
 3. Select `Missing Maps / Youth Mappers Validators Checks`
 4. Click on the arrow (I)
+   
    <img src="./assets/josm-download-preferences-MapPaintStyles2.png" alt="Map Paint Styles configuration in JOSM" width="350"><br>
    <sub><i>Figure 3: Map Paint Styles selection in JOSM preferences.</i></sub>
 5. Click **OK**
@@ -56,6 +57,7 @@ Before installing JOSM, you need to create an account on OpenStreetMap.
 9.  Select `utilsplugin2`
 10. Click **Download**
 11. Go to **Installed** and check the plugins
+  
   <img src="./assets/josm-download-preferences-Plugins.png" alt="Map Paint Styles configuration in JOSM" width="350"><br>
   <sub><i>Figure 4: Plugins selection in JOSM preferences.</i></sub>
 12. Click **OK**
