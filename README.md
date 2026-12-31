@@ -30,3 +30,10 @@ This project follows a **Docs-as-Code** and **Single Sourcing** methodology to e
 * `josm-guide.md`: Master Markdown source file containing the procedural guide and keyboard shortcut cheat sheet.
 * `josm-guide.pdf`: Auto-generated PDF deliverable synchronized with the Markdown source.
 * `assets/`: Annotated screenshots supporting key setup and validation steps.
+
+## Feedback & Support
+
+This repository is maintained as a personal reference guide, so **pull requests are not accepted**. 
+
+* **Found this guide helpful?** Feel free to give the repository a **Star** at the top right!
+* **Questions or suggestions?** Join the **Discussions** tab or open an **Issue** to share your feedback.
