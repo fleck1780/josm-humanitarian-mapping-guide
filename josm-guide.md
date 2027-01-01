@@ -14,8 +14,10 @@ Before installing JOSM, you need to create an account on OpenStreetMap.
    * Windows: `josm-setup.exe` (A)
    * Apple macOS: `JOSM macOS .zip package` (B)
 
+<p align="center">
 <img src="./assets/josm-download-table.png" alt="JOSM download table" width="600"><br>
 <sub><i>Figure 1: The version number shown in the screenshot (for example, tested 19700) may vary after new updates.</i></sub>
+</p>
 
 ## 2. How to Configure JOSM
 
@@ -30,8 +32,11 @@ Before installing JOSM, you need to create an account on OpenStreetMap.
    * `Use OAuth for all requests to https://api.openstreetmap.org/api` (F)
    * Click **New Access Token** (G) and sign in on OpenStreetMap
   
+   <p align="center">
     <img src="./assets/josm-download-preferences-OSMServer.png" alt="JOSM OSM Server preferences" width="450"><br>
    <sub><i>Figure 2: OSM Server connection settings and OAuth 2.0 authentication options.</i></sub>
+   </p>
+
    * Click **OK**
   
   ### 2.2 Set Up Map Paint Styles
@@ -41,8 +46,10 @@ Before installing JOSM, you need to create an account on OpenStreetMap.
 3. Select `Missing Maps / Youth Mappers Validators Checks`
 4. Click on the arrow (I)
    
+   <p align="center">
    <img src="./assets/josm-download-preferences-MapPaintStyles2.png" alt="Map Paint Styles configuration in JOSM" width="350"><br>
    <sub><i>Figure 3: Map Paint Styles selection in JOSM preferences.</i></sub>
+   </p>
 5. Click **OK**
 
  ### 2.3 Install Essential Plugins
@@ -58,8 +65,11 @@ Before installing JOSM, you need to create an account on OpenStreetMap.
 10. Click **Download**
 11. Go to **Installed** and check the plugins
   
+  <p align="center">
   <img src="./assets/josm-download-preferences-Plugins.png" alt="Map Paint Styles configuration in JOSM" width="350"><br>
   <sub><i>Figure 4: Plugins selection in JOSM preferences.</i></sub>
+   </p>
+
 12. Click **OK**
 
 ### 2.4 Enable Remote Control

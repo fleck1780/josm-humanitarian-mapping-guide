@@ -15,7 +15,7 @@ This repository contains a streamlined, step-by-step beginner's guide designed t
 * **Consistent UI Formatting:**
   * **Bold** for menu paths, dialog titles, and buttons (e.g., **Edit > Preferences**).
   * `Monospace` for keyboard shortcuts, tag keys/values, and plugin names (e.g., `buildings_tools`, `building=yes`).
-* **Admonitions:** Dedicated **Note** and **Warning** callouts to prevent common mapping errors (such as editing outside assigned task boundaries).
+* **Admonitions:** Dedicated **Note** callouts to prevent common mapping errors (such as editing outside assigned task boundaries).
 
 ## Documentation Workflow (Single Sourcing)
 
